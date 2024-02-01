@@ -23,6 +23,25 @@ IgboLearn emerges as the perfect solution for Chidi. It offers:
 
 ## Learning Style and Technology Usage
 Chidi enjoys visual and interactive learning methods, especially those incorporating practical examples. He prefers user-friendly applications with progress tracking features, reflecting his profound understanding of mobile technology.
+Learn.
 
-## Conclusion
-Chidi Nwankwo represents the young professionals in European countries seeking to reconnect with their African roots through language. His passion for culture, technology, and personal growth make him an ideal user for IgboLearn.
+# 📋 Functional Requirements
+
+| Functional Requirement     | Description |
+| -------------------------- | ----------- |
+| 🌐 Basic Language Modules  | Create modules that teach fundamental Igbo language skills such as popular phrases, greetings, and key vocabulary. |
+| 🧩 Quiz Features           | Use MIT App Inventor's UI components to implement quiz functionality that tests users' knowledge and reinforces learning. |
+| 🔊 Audio Playback          | Employ the UI components from MIT App Inventor for audio playback, enhancing the language learning experience with auditory elements. |
+| 🖌️ Simple User Interface  | Design a straightforward and intuitive user interface suitable for beginners, leveraging the drag-and-drop features of MIT App Inventor. |
+| 📡 Offline Access          | Ensure that critical learning resources are available offline by utilizing MIT App Inventor's data storage and retrieval capabilities. |
+
+# 📊 Non-Functional Requirements
+
+| Non-Functional Requirement | Description |
+| -------------------------- | ----------- |
+| 📱 Compatibility           | Ensure that the app functions flawlessly across multiple Android versions and devices. |
+| 🔝 Scalability             | Make the app scalable, enabling the inclusion of more sophisticated features or content in subsequent updates. |
+| ⚡ Performance              | Optimize for smooth performance, particularly when handling media elements like audio, within the limits of MIT App Inventor. |
+| 🛠️ Maintainability         | MIT App Inventor's block-based development style requires well-documented and organized code for easy upgrades and maintenance. |
+| 🎨 Simple Aesthetic        | Adopt a simple and clear style in app design to match the graphical capabilities of MIT App Inventor. |
+
